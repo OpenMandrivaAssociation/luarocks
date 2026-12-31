@@ -1,9 +1,9 @@
-%define luaver 5.4
+%define luaver 5.5
 %define luapkgdir %{_datadir}/lua/%{luaver}
 
 Name:           luarocks
 Version:        3.13.0
-Release:        1
+Release:        2
 Summary:        Deployment and management system for Lua modules
 
 Group:          Development/Other
